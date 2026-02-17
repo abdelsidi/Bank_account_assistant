@@ -1,0 +1,19 @@
+{
+  "name": "n8n-bank-ai-integration",
+  "version": "1.0.0",
+  "description": "n8n nodes for Bank AI Assistant integration",
+  "main": "index.js",
+  "scripts": {
+    "build": "n8n build",
+    "start": "n8n start"
+  },
+  "dependencies": {
+    "n8n-nodes-base": "^1.0.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "n8n": "^2.8.3",
+    "typescript": "^5.0.0"
+  }
+}
